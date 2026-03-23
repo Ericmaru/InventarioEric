@@ -57,11 +57,18 @@ public class InventorySlots : MonoBehaviour
     void CloseWindow()
     {
         inspectWindow.SetActive(false);
+
+        closeButton.onClick.RemoveListener(CloseWindow);
     }
 
     void DeleteItem()
     {
-
+        InvenorManager.Instance.Items [slotNumber] = null;
+        InvenorManager.Instance.ItemsNames [slotNumber].text = "Empty";
+        InvenorManager.Instance.ItemsImages [slotNumber].sprite = null;
+        slotItem = null;
+        deleteButton.onClick.RemoveListener[DeleteItem];
+        CloseWindow();
     }
 
 }

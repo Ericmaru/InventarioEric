@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1658480fc7f737f4aaa6e465bd6db0f9
+guid: f315a8dd9028f4d41aef3f490fee4c4b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3224390935954382231
-    second: OperaorSkin_0
+      213: 4818287026709116203
+    second: devil_may_cry_3_red_orb_render_png_by_vigoord_dcl474k-pre_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: OperaorSkin_0
+      name: devil_may_cry_3_red_orb_render_png_by_vigoord_dcl474k-pre_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 42
-        width: 720
-        height: 156
+        x: 5
+        y: 10
+        width: 243
+        height: 344
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 962237df689a043d0800000000000000
-      internalID: -3224390935954382231
+      spriteID: b25bedcb58efdd240800000000000000
+      internalID: 4818287026709116203
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      OperaorSkin_0: -3224390935954382231
+      devil_may_cry_3_red_orb_render_png_by_vigoord_dcl474k-pre_0: 4818287026709116203
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
